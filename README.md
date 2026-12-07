@@ -1,3 +1,2 @@
-# YuuzCam
-
-Native Android camera by Yuuz. Android 10+. Photo/video with CameraX. Initial development build; device testing pending.
+# YuuzCam · Studio Edition v1.0.0
+Independent native Android CameraX project. Android 10+. Photo and video, tap focus, pinch zoom, torch, camera switch, MediaStore. New implementation, not a modified SmoothCam APK. Original SmoothCam website and assets are not redistributed. Device testing and performance measurement pending; no original Horizon Lock or OEM stabilization. Build via Actions or JDK 17, SDK 35, Gradle 8.9: gradle -p android :app:assembleDebug. Debug APK is for testing, not production. No third-party license transfer is claimed.
